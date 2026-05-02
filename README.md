@@ -6,6 +6,22 @@ This is intentionally a compatibility subset, not a full Anthropic API clone. It
 
 ## Install
 
+Install directly from GitHub:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/yingray/claudex/main/install.sh | sh
+```
+
+For a pinned install, set `CLAUDEX_INSTALL_REF` to a tag or commit SHA:
+
+```sh
+CLAUDEX_INSTALL_REF=<tag-or-commit-sha>
+curl -fsSL "https://raw.githubusercontent.com/yingray/claudex/$CLAUDEX_INSTALL_REF/install.sh" \
+  | CLAUDEX_INSTALL_REF="$CLAUDEX_INSTALL_REF" sh
+```
+
+If you already cloned the repository:
+
 ```sh
 npm run build
 sh install.sh
@@ -56,6 +72,12 @@ CLAUDEX_WORKSPACE_ROOT=/path/to/repo claudex
 
 ```sh
 sh uninstall.sh
+```
+
+Or uninstall directly from GitHub:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/yingray/claudex/main/uninstall.sh | sh
 ```
 
 To remove cache/config too:
